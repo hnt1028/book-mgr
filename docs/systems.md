@@ -1,5 +1,7 @@
 ﻿# 設計のルール
 
+クリーンアーキテクチャにもとづく、層構成、Domain層、命名のルールを定める。
+
 ## 層構成と依存の向き
 
 ```
@@ -33,16 +35,7 @@ Presentation → UseCase → Interface(Domain) ← Repository(Data)
 
 ## 設計書
 
-1. 設計書は `docs/design/` に置く。
-2. 設計フェーズで、少なくとも次を作成する。
-   - 機能一覧とユースケース一覧
-   - Entity と Value の定義
-   - Interface の定義と、実装する Repository の一覧
-   - 外部API(NDL、Google Books)の利用仕様と、取得結果の統合方針
-   - 外部APIのモックの仕様(結合テストで使う。[結合テスト](integration-test.md)を参照)
-   - 画面一覧と画面遷移
-   - エラーの分類と扱い
-3. 実装中に設計を変更したときは、同じPRで設計書も更新する。
+設計書の種類、ID、置き場所、テンプレートは、[設計書のルール](systems-document.md)に従う。実装中に設計を変更したときは、同じPRで設計書も更新する。
 
 ## 命名
 
