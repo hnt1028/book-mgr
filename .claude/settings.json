@@ -7,7 +7,12 @@
       "Read(./.env.*)",
       "Read(./secrets/**)",
       "Bash(git push --force*)",
-      "Bash(git push -f *)"
+      "Bash(git push -f *)",
+      "Bash(gh pr merge*)",
+      "Bash(gh api *merge*)",
+      "Bash(git push*master*)",
+      "Bash(git push*develop*)",
+      "mcp__github__merge_pull_request"
     ]
   }
 }
