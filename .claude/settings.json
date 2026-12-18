@@ -6,6 +6,7 @@
       "Read(./.env)",
       "Read(./.env.*)",
       "Read(./secrets/**)",
+      "Read(./Config/Secrets.xcconfig)",
       "Bash(git push --force*)",
       "Bash(git push -f *)",
       "Bash(gh pr merge*)",
